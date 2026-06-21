@@ -1,0 +1,3 @@
+# Carpeta de fotos para la línea de tiempo
+# Pon aquí tus fotos numeradas: 01.jpg, 02.jpg, 03.jpg...
+# y actualiza las rutas en content/timeline.py
